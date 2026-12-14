@@ -1,0 +1,20 @@
+name: PipelineGuard
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pipelineguard:
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
+      security-events: write
+    uses: amenkhelil/PipelineGuard/.github/workflows/reusable-pipeline.yml@039b0e59ed37240fa568c5853e2e9359cb787b1c
+    with:
+      lint-paths: "app.py models/"
+      test-path: "tests/"
+      framework-ref: 039b0e59ed37240fa568c5853e2e9359cb787b1c
