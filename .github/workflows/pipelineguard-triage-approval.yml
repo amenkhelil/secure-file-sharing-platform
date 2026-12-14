@@ -30,4 +30,4 @@ jobs:
     with:
       run_id: ${{ inputs.run_id }}
       decision: ${{ inputs.decision }}
-      framework-ref: 039b0e59ed37240fa568c5853e2e9359cb787b1c
+      framework-ref: 791b7e5f1037f0b52c5d58efbd3e69fba0678877
