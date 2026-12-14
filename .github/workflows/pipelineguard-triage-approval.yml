@@ -26,8 +26,8 @@ jobs:
       actions: read
       contents: read
       pull-requests: write
-    uses: amenkhelil/PipelineGuard/.github/workflows/triage-approval.yml@039b0e59ed37240fa568c5853e2e9359cb787b1c
+    uses: amenkhelil/PipelineGuard/.github/workflows/triage-approval.yml@c25c553d08e5828d2d49fad99c432315ec262900
     with:
       run_id: ${{ inputs.run_id }}
       decision: ${{ inputs.decision }}
-      framework-ref: 791b7e5f1037f0b52c5d58efbd3e69fba0678877
+      framework-ref: c25c553d08e5828d2d49fad99c432315ec262900
