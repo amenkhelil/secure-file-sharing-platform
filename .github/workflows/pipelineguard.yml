@@ -13,8 +13,8 @@ jobs:
       contents: read
       pull-requests: read
       security-events: write
-    uses: amenkhelil/PipelineGuard/.github/workflows/reusable-pipeline.yml@6be80fd8465d8ec70c27cc1ba33f84dac9c0a910
+    uses: amenkhelil/PipelineGuard/.github/workflows/reusable-pipeline.yml@c25c553d08e5828d2d49fad99c432315ec262900
     with:
       lint-paths: "app.py models/"
       test-path: "tests/"
-      framework-ref: 6be80fd8465d8ec70c27cc1ba33f84dac9c0a910
+      framework-ref: c25c553d08e5828d2d49fad99c432315ec262900
